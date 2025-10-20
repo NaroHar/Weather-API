@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Microsoft JhengHei', Arial, sans-serif;
+    background: bisque;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+.weather-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.current-weather {
+    text-align: center;
+}
+
+.current-weather h2 {
+    color: #5a67d8;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+.weather-icon {
+    font-size: 4em;
+    margin: 15px 0;
+}
+
+.temperature {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #2c3e50;
+    margin: 10px 0;
+}
+
+.weather-description {
+    font-size: 1.3em;
+    color: #666;
+    margin: 10px 0;
+}
+
+.weather-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.detail-item {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.detail-label {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.detail-value {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.forecast-section h3 {
+    color: #5a67d8;
+    margin-bottom: 15px;
+    font-size: 1.3em;
+}
+
+.forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 12px;
+}
+
+.forecast-item {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.forecast-date {
+    font-weight: bold;
+    color: #5a67d8;
+    margin-bottom: 8px;
+    font-size: 0.9em;
+}
+
+.forecast-icon {
+    font-size: 2em;
+    margin: 8px 0;
+}
+
+.forecast-temp {
+    font-size: 0.9em;
+    color: #555;
+    margin: 3px 0;
+}
+
+.loading {
+    text-align: center;
+    color: #666;
+    font-size: 1.2em;
+    padding: 40px;
+}
+
+.error {
+    background: #fee;
+    color: #c33;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    margin: 20px 0;
+    border: 1px solid #fcc;
+}
+
+.refresh-btn {
+    background: #5a67d8;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 6px;
+    font-size: 1em;
+    cursor: pointer;
+    display: block;
+    margin: 15px auto;
+}
+
+.refresh-btn:hover {
+    background: #4c51bf;
+}
+
+.update-time {
+    text-align: center;
+    color: #999;
+    font-size: 0.85em;
+    margin-top: 12px;
+}

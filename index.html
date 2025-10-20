@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>台北天氣顯示</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>台北市天氣資訊</h1>
+
+        <div id="loading" class="loading">載入中...</div>
+        <div id="error" style="display: none;"></div>
+        <div id="weatherContent" style="display: none;">
+            <div class="weather-card">
+                <div class="current-weather">
+                    <h2>目前天氣</h2>
+                    <div class="weather-icon" id="currentIcon">🌤️</div>
+                    <div class="temperature" id="currentTemp">--°C</div>
+                    <div class="weather-description" id="currentWeather">--</div>
+
+                    <div class="weather-details">
+                        <div class="detail-item">
+                            <div class="detail-label">降雨機率</div>
+                            <div class="detail-value" id="rainProb">--%</div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-label">舒適度</div>
+                            <div class="detail-value" id="comfort">--</div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-label">最低溫</div>
+                            <div class="detail-value" id="minTemp">--°C</div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-label">最高溫</div>
+                            <div class="detail-value" id="maxTemp">--°C</div>
+                        </div>
+                    </div>
+
+                    <div class="update-time" id="updateTime">--</div>
+                </div>
+            </div>
+
+            <div class="weather-card">
+                <div class="forecast-section">
+                    <h3>未來天氣預報</h3>
+                    <div class="forecast-grid" id="forecastGrid"></div>
+                </div>
+            </div>
+
+            <button class="refresh-btn" onclick="loadWeather()">重新整理</button>
+        </div>
+    </div>
+    <script src="api.js" charset=”utf-8”></script>
+</body>
+
+</html>
